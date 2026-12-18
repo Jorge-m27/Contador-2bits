@@ -9,12 +9,20 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Este proyecto consiste en el diseño de un circuito lógico digital capaz de comparar dos números binarios de 2 bits.
+
+El circuito recibe cuatro señales de entrada, correspondientes a dos números binarios (A y B), y determina cuál de ellos tiene mayor valor.
 
 ## How to test
 
-Explain how to use your project
+El comparador cuenta con tres salidas:
+
+S: Se activa cuando el número A es mayor que B.
+Cout: Se activa cuando los números A y B son iguales.
+Y0: Se activa cuando el número A es menor que B.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+El circuito fue diseñado mediante compuertas lógicas AND, OR y NOT, y se verificó mediante simulación en Wokwi.
+
+El objetivo es demostrar el funcionamiento de un comparador digital utilizando lógica combinacional.
